@@ -16,11 +16,11 @@
 - DTO 
 
 ## Services
-### User
-### Authentication
-### Studio
-### Asset Management
-### Project Management 
+- User
+- Authentication
+- Studio
+- Asset Management
+- Project Management 
 
 ## Design(s)
 <details>
