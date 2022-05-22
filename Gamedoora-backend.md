@@ -1,9 +1,28 @@
 # Welcome to Gamedoora design doc
 
-## Abstract
+## Abstract 
+### Gamedoora backend has a layered architecture with the following layers
+- DB
+- Data Access 
+- Service
+- Proxy
+- Edge
+### Each of the service, proxy and edge layers are further divided into
+- API 
+- Assembler
+ - Config Service
+- Mapper 
+- DAO
+- DTO 
 
+## Services
+### User
+### Authentication
+### Studio
+### Asset Management
+### Project Management 
 
-## Design Screenshot(s)
+## Design(s)
 <details>
 <summary>View Screenshots</summary>
 
@@ -13,3 +32,8 @@
 
 
 ## Alternatives
+- Three layered system without proxy or edge services
+  - Discarded because the layers will not scale well when UI needs discrete pieces of data or the request data shape changes based on different clients.
+  - Caching was getting coupled with services rather than being a separate entity.
+ 
+
