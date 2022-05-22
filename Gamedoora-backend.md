@@ -1,5 +1,7 @@
 # Welcome to Gamedoora design doc
 
+> Describes the overall architecture for Gamedoora backend
+
 ## Abstract 
 ### Gamedoora backend has a layered architecture with the following layers
 - DB
