@@ -3,12 +3,26 @@
 > Describes the overall architecture for Gamedoora backend
 
 ## Abstract 
+This is the central document that describes the architecture and the various components of the backend.
+
 ### Gamedoora backend has a layered architecture with the following layers
 - DB
 - Data Access 
 - Service
 - Proxy
 - Edge
+
+## Database 
+- Graph
+  - [Neo4j](https://neo4j.com/docs/)
+- Relational
+  - [Postgres](https://www.postgresql.org/docs/)
+
+## Data Access
+- Hibernate
+  - Postgres
+  - Neo4j[https://neo4j.com/developer/neo4j-ogm/]
+
 ### Each of the service, proxy and edge layers are further divided into
 - API 
 - Assembler
@@ -23,12 +37,17 @@
 - Studio
 - Asset Management
 - Project Management 
+## Proxy
+- Service Aggregetor  
+   Aggregates the different response data into single response that can be consumed by edge service.
+- Authentication  
+  Provides a gateway to authenticate clients irrepective of origin.
+- Caching  
+  Provides cache for often read objects but seldom updated objects.the decision has to be made whether to use redis or JBoss data grid.
 
-## Database 
-- Graph
-  - [Neo4j](https://neo4j.com/docs/)
-- Relational
-  - [Postgres](https://www.postgresql.org/docs/)
+##Edge
+- Web Api Edge Service  
+- Mobile Api Edge Service
 
 ## Design(s)
 <details>
