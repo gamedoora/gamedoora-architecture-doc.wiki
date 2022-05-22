@@ -39,13 +39,13 @@ This is the central document that describes the architecture and the various com
 - Project Management 
 ## Proxy
 - Service Aggregetor  
-   Aggregates the different response data into single response that can be consumed by edge service.
+  - Aggregates the different response data into single response that can be consumed by edge service.
 - Authentication  
-  Provides a gateway to authenticate clients irrepective of origin.
+  - Provides a gateway to authenticate clients irrepective of origin.
 - Caching  
-  Provides cache for often read objects but seldom updated objects.the decision has to be made whether to use redis or JBoss data grid.
+  - Provides cache for often read objects but seldom updated objects.the decision has to be made whether to use redis or JBoss data grid.
 
-##Edge
+## Edge
 - Web Api Edge Service  
 - Mobile Api Edge Service
 
