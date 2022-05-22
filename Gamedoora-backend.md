@@ -21,7 +21,7 @@ This is the central document that describes the architecture and the various com
 ## Data Access
 - Hibernate
   - Postgres
-  - Neo4j[https://neo4j.com/developer/neo4j-ogm/]
+  - [Neo4j](https://neo4j.com/developer/neo4j-ogm/)
 
 ### Each of the service, proxy and edge layers are further divided into
 - API 
