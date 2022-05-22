@@ -20,7 +20,7 @@ This is the central document that describes the architecture and the various com
 
 ## Data Access
 - Hibernate
-  - Postgres
+  - [Postgres](https://docs.spring.io/spring-data/jpa/docs/current/reference/html/)
   - [Neo4j](https://neo4j.com/developer/neo4j-ogm/)
 
 ### Each of the service, proxy and edge layers are further divided into
