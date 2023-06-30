@@ -8,3 +8,6 @@ Welcome to the gamedoora-architecture-doc wiki!
 
 ![SystemArchitecture](https://user-images.githubusercontent.com/12994292/169681294-cc44944b-7ac1-4840-b0fd-42380ddd72de.png)
 
+> How authentication and service calls will work together 
+
+![GD-Backend-flow](https://github.com/gamedoora/gamedoora-architecture-doc/assets/1913747/9f159269-b0d4-4060-be18-d846622b280b)
